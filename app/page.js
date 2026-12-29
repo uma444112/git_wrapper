@@ -218,7 +218,7 @@ export default function Home() {
             GitWrapped
           </Link>
           <a
-            href="https://github.com/uma444112/Gitwrapp"
+            href="https://github.com/uma444112/git_wrapper"
             target="_blank"
             rel="noopener noreferrer"
             className={s.starButton}
